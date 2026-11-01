@@ -117,6 +117,8 @@ export const WORK_YEARS = {
   'essays-9': { year: -725, approx: true },
   'literature-46': { year: -412, approx: true, note: 'Plays in the volume span c. 431–408 BCE' },
   'philosophy-50': { year: -375, approx: true },
+  'philosophy-52': { year: -375, approx: true, note: 'Jowett translation, National Library Co. Edition De Luxe, c. 1900' },
+  'philosophy-53': { year: -390, approx: true, note: 'Early and late dialogues, c. 399–347 BC; Jowett translation' },
   'philosophy-9': { year: -340, approx: true },
   'essays-8': { year: 121, approx: true },
   'literature-23': { year: 1320, approx: true },

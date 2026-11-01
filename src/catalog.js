@@ -372,6 +372,20 @@ export const shelves = [
         description:
           'Vico’s Scienza Nuova (1725; final edition 1744) argues that humans can truly know the civil world because they made it. Tracing nations through an age of gods, an age of heroes and an age of men, he reads myth, poetry and language as records of how early peoples thought, and sees history moving in recurring cycles (corsi e ricorsi). Neglected in his lifetime, it later shaped the philosophy of history, from Herder and Michelet to Joyce.',
       },
+      {
+        title: 'The Dialogues of Plato, Vol. II: The Republic',
+        spine: 'Plato II · Republic',
+        author: 'Plato (tr. B. Jowett, Edition De Luxe)',
+        description:
+          'Volume II of the four-volume Jowett translation published by the National Library Company, New York, as an "Edition De Luxe" limited to one thousand sets (c. 1900, Aldus Deluxe device). It holds Jowett’s English text of the Republic: Socrates’ search for justice, the city in words ruled by philosopher-kings, the sun, the divided line and the cave, the decline of constitutions, and the Myth of Er.',
+      },
+      {
+        title: 'The Dialogues of Plato, Vol. IV: Charmides and Other Dialogues',
+        spine: 'Plato IV · Charmides',
+        author: 'Plato (tr. B. Jowett, Edition De Luxe)',
+        description:
+          'Volume IV of the National Library Company "Edition De Luxe" Jowett translation (New York, c. 1900, limited to one thousand sets). Part One gathers the Charmides (temperance), Lysis (friendship), Laches (courage), Protagoras (the unity of virtue), Euthydemus and Ion (the inspiration of the poet); Part Two gives the Gorgias, Alcibiades I, Parmenides, Theaetetus, Sophist, Timaeus, Critias (Atlantis) and selections from the Laws, each with Jowett’s introductions.',
+      },
     ],
   },
   {

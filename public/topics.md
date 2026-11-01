@@ -1,6 +1,6 @@
 # Topic Index of Garrett's Library
 
-56 topics, 150 books. Live: https://nmpy7knjd8-code.github.io/library-bookshelf/topics.html
+56 topics, 152 books. Live: https://nmpy7knjd8-code.github.io/library-bookshelf/topics.html
 
 ## Aesthetics and Art
 
@@ -10,6 +10,7 @@
 - *Philosophy of Poetry (The Genius of Lucretius)*, Henri Bergson: Bergson argues that Lucretius's genius lies in making philosophy felt poetically, poetry being a vehicle of intuition rather than decoration.
 - *Selected Essays of William Hazlitt*, William Hazlitt: Hazlitt defends 'gusto', the power of passion in art, and judges painting and literature by their vividness of feeling rather than rules.
 - *The Birth of Tragedy and The Case of Wagner*, Friedrich Nietzsche: Nietzsche argues that Greek tragedy fused the Apollonian (form, image) and Dionysian (intoxication, unity) and that 'only as an aesthetic phenomenon is existence justified'; the Case of Wagner turns this into a polemic against Wagner as decadent.
+- *The Dialogues of Plato, Vol. II: The Republic*, Plato (tr. B. Jowett, Edition De Luxe): Jowett's translation: Plato holds that art is imitation of appearances and morally dangerous, the founding statement of the 'ancient quarrel between philosophy and poetry'.
 - *The Republic*, Plato (tr. Desmond Lee, Penguin Classics): Plato holds that art is imitation of appearances and morally dangerous, the founding statement of the 'ancient quarrel between philosophy and poetry'.
 - *The Romantic Rebellion*, Kenneth Clark: Clark presents Romantic painting (roughly 1790–1860) as a rebellion of passion, imagination and the sublime against classical order, through figures such as Goya, Blake, Turner, Delacroix and Géricault.
 - *The World as Will and Representation, Vol. I*, Arthur Schopenhauer: Schopenhauer holds that aesthetic contemplation briefly frees us from the will by grasping the Platonic Ideas, and that music copies the will itself rather than any idea.
@@ -43,6 +44,8 @@
 - *Greek Science in Antiquity*, Marshall Clagett: Clagett traces Greek science from the Presocratics through Hellenistic mathematics, astronomy and medicine, and follows its transmission into late antiquity.
 - *Lives of the Caesars*, Suetonius: Suetonius's biographies of Julius Caesar through Domitian arrange private habits, vices and omens by topic, giving a scandal-rich but invaluable portrait of imperial power.
 - *The Complete Poems of Cavafy*, C. P. Cavafy (tr. Rae Dalven): Cavafy's poems revisit Hellenistic and Roman-era Alexandria and Antioch, treating history ironically and with sympathy for losers and the declining.
+- *The Dialogues of Plato, Vol. II: The Republic*, Plato (tr. B. Jowett, Edition De Luxe): Jowett's translation: Set in the Piraeus, the dialogue reflects Athenian debates about democracy, Sparta and the sophists.
+- *The Dialogues of Plato, Vol. IV: Charmides and Other Dialogues*, Plato (tr. B. Jowett, Edition De Luxe): The dialogues sketch Athenian life among sophists, generals and noble youths such as Charmides, Critias and Alcibiades.
 - *The Iliad*, Homer: Homer's epic of Achilles' wrath at Troy shows honor, mortality and grief as the core of the heroic ethos.
 - *The Life of Greece*, Will Durant: Durant presents Greek civilization to the Roman conquest as the fountainhead of Western philosophy, art and democracy, in a narrative, humanistic style.
 - *The New Science*, Giambattista Vico (tr. Thomas Goddard Bergin and Max Harold Fisch): Vico draws heavily on Roman law and early Roman history, and on Homer, to reconstruct the heroic age of the Greeks and Romans.
@@ -66,6 +69,8 @@
 - *Ethics*, Benedict de Spinoza: Spinoza deduces in geometric order that there is only one substance with infinite attributes, of which thought and extension are the two known to us.
 - *Logic*, Martin Heidegger: In this lecture course Heidegger argues that logic must be grounded in a questioning of language and the human being rather than treated as formal calculation.
 - *Process and Reality, corrected edition*, Alfred North Whitehead: Whitehead replaces enduring substances with 'actual occasions' of experience that become and perish, making process the basic reality.
+- *The Dialogues of Plato, Vol. II: The Republic*, Plato (tr. B. Jowett, Edition De Luxe): Jowett's translation: Plato holds that the Forms are fully real, while sensible things are only images of them, as the shadows in the cave are images of objects.
+- *The Dialogues of Plato, Vol. IV: Charmides and Other Dialogues*, Plato (tr. B. Jowett, Edition De Luxe): The Parmenides turns sharp objections against the theory of Forms, and the Sophist redefines not-being as difference so that falsehood becomes possible.
 - *The Metaphysics*, Aristotle (tr. Hugh Lawson-Tancred, Penguin Classics): Aristotle defines first philosophy as the study of being qua being and argues that substance (ousia), above all form, is the primary sense of being, culminating in the unmoved mover.
 - *The Question Concerning Technology and Other Essays*, Martin Heidegger: Heidegger treats technology as a mode of revealing, a destining of Being, and reads Nietzsche's 'God is dead' as the completion of Western metaphysics.
 - *The Republic*, Plato (tr. Desmond Lee, Penguin Classics): Plato holds that the Forms are fully real, while sensible things are only images of them, as the shadows in the cave are images of objects.
@@ -154,6 +159,7 @@
 
 - *Being and Time*, Martin Heidegger: Heidegger argues that authentic existence is 'being-toward-death', anticipating one's own death as one's ownmost possibility.
 - *Limits to Medicine*, Ivan Illich: Illich argues that modern medicine has expropriated people's ability to face pain and death, turning death into a technical event.
+- *The Dialogues of Plato, Vol. II: The Republic*, Plato (tr. B. Jowett, Edition De Luxe): Jowett's translation: Plato argues for the soul's immortality and ends with the Myth of Er, in which souls are judged after death and choose their next lives.
 - *The Iliad*, Homer: The Iliad confronts heroic glory with death, culminating in Priam and Achilles grieving together.
 - *The Republic*, Plato (tr. Desmond Lee, Penguin Classics): Plato argues for the soul's immortality and ends with the Myth of Er, in which souls are judged after death and choose their next lives.
 - *The Tragedy of King Lear*, William Shakespeare (intro & notes by Mary Barron): Lear's suffering and Cordelia's death present a world in which justice and consolation may fail.
@@ -164,6 +170,8 @@
 - *On Experience, Nature, and Freedom*, John Dewey: Dewey holds that education is the reconstruction of experience, with learning arising from active inquiry rather than passive reception.
 - *On the Aesthetic Education of Man*, Friedrich Schiller: Schiller holds that aesthetic education is the necessary preparation for moral and political freedom.
 - *The American Lyceum*, Author uncertain: The lyceum movement is presented as a form of public adult education in nineteenth-century America (details unconfirmed).
+- *The Dialogues of Plato, Vol. II: The Republic*, Plato (tr. B. Jowett, Edition De Luxe): Jowett's translation: Plato outlines the guardians' education, from censored music and gymnastics to mathematics and dialectic, and defines education as turning the soul toward the light rather than filling it with knowledge.
+- *The Dialogues of Plato, Vol. IV: Charmides and Other Dialogues*, Plato (tr. B. Jowett, Edition De Luxe): The Laws selections define true education as training in virtue from youth and set out the education of the young.
 - *The Republic*, Plato (tr. Desmond Lee, Penguin Classics): Plato outlines the guardians' education, from censored music and gymnastics to mathematics and dialectic, and defines education as turning the soul toward the light rather than filling it with knowledge.
 
 ## Enlightenment
@@ -181,6 +189,8 @@
 - *Ethics*, Benedict de Spinoza: Spinoza argues that freedom and blessedness come from understanding the causes of our emotions, culminating in the intellectual love of God.
 - *On the Genealogy of Morals*, Friedrich Nietzsche: Nietzsche argues that 'good/evil' morality grew from the ressentiment of the weak against 'good/bad' noble values, and that guilt grew from debt.
 - *Oxford Student’s Aristotle, Vol. V: Ethics*, Aristotle (Oxford Student’s edition): Aristotle holds that the human good is eudaimonia, activity of the soul in accordance with virtue, with each virtue a mean found by practical wisdom.
+- *The Dialogues of Plato, Vol. II: The Republic*, Plato (tr. B. Jowett, Edition De Luxe): Jowett's translation: Plato argues that virtue is the soul's inner harmony (wisdom, courage, moderation and justice) and that justice is worth choosing for its own sake, not just for its rewards.
+- *The Dialogues of Plato, Vol. IV: Charmides and Other Dialogues*, Plato (tr. B. Jowett, Edition De Luxe): The Charmides (temperance), Laches (courage) and Protagoras (the unity of virtue and whether it can be taught) test definitions of the virtues and end in aporia, pointing toward virtue as a kind of knowledge.
 - *The Rebel*, Albert Camus: Camus argues that rebellion affirms a human limit and solidarity ('I rebel, therefore we exist'), and condemns revolutions that justify murder.
 - *The Republic*, Plato (tr. Desmond Lee, Penguin Classics): Plato argues that virtue is the soul's inner harmony (wisdom, courage, moderation and justice) and that justice is worth choosing for its own sake, not just for its rewards.
 - *The World as Will and Representation, Vol. I*, Arthur Schopenhauer: Schopenhauer founds ethics on compassion, recognizing the same will in all beings, and praises ascetic denial of the will.
@@ -243,6 +253,8 @@
 ## Justice
 
 - *Oxford Student’s Aristotle, Vol. V: Ethics*, Aristotle (Oxford Student’s edition): Aristotle treats justice as the complete virtue in relation to others, distinguishing distributive from corrective justice.
+- *The Dialogues of Plato, Vol. II: The Republic*, Plato (tr. B. Jowett, Edition De Luxe): Jowett's translation: Socrates rejects Thrasymachus's view that justice is the advantage of the stronger, defining justice as each part of the city and of the soul doing its own work, and argues that the just life is happier than the unjust.
+- *The Dialogues of Plato, Vol. IV: Charmides and Other Dialogues*, Plato (tr. B. Jowett, Edition De Luxe): In the Gorgias Socrates holds that it is better to suffer injustice than to do it, against Callicles' praise of the strong man's appetites.
 - *The Republic*, Plato (tr. Desmond Lee, Penguin Classics): Plato's Socrates rejects Thrasymachus's view that justice is the advantage of the stronger, defining justice as each part of the city and of the soul doing its own work, and argues that the just life is happier than the unjust.
 - *The Social Contract*, Jean-Jacques Rousseau: Rousseau holds that justice in political society comes from law made by the general will, replacing natural instinct with duty.
 
@@ -254,6 +266,8 @@
 - *Hamann’s Poetical Works / Schriften*, J. G. Hamann: Hamann argues against Kant that reason is inseparable from language, tradition and faith.
 - *Meta-Meditations*, Sesonske and Fleming: Sesonske and Fleming's contributors reexamine Descartes' method of doubt, the cogito and his proofs as live problems of certainty and self-knowledge.
 - *On Experience, Nature, and Freedom*, John Dewey: Dewey treats knowing as active inquiry resolving problematic situations, rather than a spectator copying reality.
+- *The Dialogues of Plato, Vol. II: The Republic*, Plato (tr. B. Jowett, Edition De Luxe): Jowett's translation: Plato distinguishes knowledge of the unchanging Forms from opinion about the changing sensible world, through the divided line and the allegory of the cave.
+- *The Dialogues of Plato, Vol. IV: Charmides and Other Dialogues*, Plato (tr. B. Jowett, Edition De Luxe): The Theaetetus examines and rejects knowledge as perception, as true opinion and as true opinion with an account.
 - *The New Science*, Giambattista Vico (tr. Thomas Goddard Bergin and Max Harold Fisch): Against Descartes, Vico holds that we can truly know only what we have made (verum ipsum factum), so the civil world, made by humans, is more knowable than nature.
 - *The Question Concerning Technology and Other Essays*, Martin Heidegger: In 'Science and Reflection' and 'The Age of the World Picture' Heidegger argues that modern science is 'the theory of the real', securing beings in advance as calculable objects.
 - *The Republic*, Plato (tr. Desmond Lee, Penguin Classics): Plato distinguishes knowledge of the unchanging Forms from opinion about the changing sensible world, through the divided line and the allegory of the cave.
@@ -293,6 +307,7 @@
 - *A Return to Love*, Marianne Williamson: Williamson holds that love is our true nature and that miracles are shifts from fear to love.
 - *Shakespeare’s Sonnets*, William Shakespeare: Shakespeare's sonnets treat love as a struggle against time, set against desire and betrayal.
 - *The Brothers Karamazov*, Fyodor Dostoevsky: Zosima teaches that hell is 'the suffering of being unable to love' and preaches active love.
+- *The Dialogues of Plato, Vol. IV: Charmides and Other Dialogues*, Plato (tr. B. Jowett, Edition De Luxe): The Lysis asks what friendship (philia) is, whether like loves like or opposite loves opposite, and leaves the question open.
 - *The Divine Comedy*, Dante Alighieri: Dante's love for Beatrice leads him toward divine love.
 
 ## Milton
@@ -315,6 +330,8 @@
 - *Fearful Symmetry: A Study of William Blake*, Northrop Frye: Frye reads Blake's prophetic books as a unified mythic system.
 - *Man and His Symbols*, Carl G. Jung: Jung holds that symbols in dreams and myths arise from archetypes in the collective unconscious.
 - *Myths of Crete & Pre-Hellenic Europe*, Donald A. Mackenzie: Mackenzie retells Cretan and pre-Hellenic myths, linking them to Minoan archaeology and comparative folklore.
+- *The Dialogues of Plato, Vol. II: The Republic*, Plato (tr. B. Jowett, Edition De Luxe): Jowett's translation: Plato uses myths of his own, the 'noble lie' of metals and the Myth of Er on judgment and reincarnation, to convey what argument cannot.
+- *The Dialogues of Plato, Vol. IV: Charmides and Other Dialogues*, Plato (tr. B. Jowett, Edition De Luxe): The Critias tells the myth of Atlantis, the island empire swallowed by the sea after its war with ancient Athens.
 - *The Hero with a Thousand Faces*, Joseph Campbell: Campbell interprets myths psychologically as variations of a monomyth expressing universal truths about the psyche.
 - *The Key to Understand C. G. Jung*, Benoit Rousseau: A short guide to Jung's archetypes, the collective unconscious and individuation.
 - *The New Science*, Giambattista Vico (tr. Thomas Goddard Bergin and Max Harold Fisch): Vico reads myths as 'true narrations' of early peoples, who thought in vivid poetic universals: Jove, for instance, is the first gentiles' image of the thundering sky.
@@ -329,6 +346,7 @@
 - *Creative Evolution*, Henri Bergson: Bergson argues that evolution is driven by a creative élan vital rather than mechanism or final design.
 - *Essays and Lectures*, Ralph Waldo Emerson (Library of America): Emerson's Nature holds that natural facts are symbols of spiritual facts.
 - *Process and Reality, corrected edition*, Alfred North Whitehead: Whitehead treats nature as a web of experiential processes rather than inert matter.
+- *The Dialogues of Plato, Vol. IV: Charmides and Other Dialogues*, Plato (tr. B. Jowett, Edition De Luxe): The Timaeus presents the cosmos as the work of a divine craftsman shaping the four elements on mathematical models.
 - *The Earth Has a Soul*, C. G. Jung, edited by Meredith Sabini: Jung argues that modern people suffer from a severed relation to nature and should restore it through soul and instinct.
 - *Walden and Other Writings*, Henry David Thoreau: Thoreau finds spiritual and moral truth in close, daily observation of nature at Walden.
 
@@ -356,6 +374,8 @@
 - *Philosophy of Poetry (The Genius of Lucretius)*, Henri Bergson: Bergson holds that poetry such as Lucretius's can do philosophical work by making ideas felt.
 - *Poets on Poetry*, Edited by Norman: Practising poets reflect on how poems are made and why they matter (editor identification not confirmed).
 - *Shakespeare’s Sonnets*, William Shakespeare: Shakespeare's sonnets claim that verse can outlast time and give immortality to the beloved.
+- *The Dialogues of Plato, Vol. II: The Republic*, Plato (tr. B. Jowett, Edition De Luxe): Jowett's translation: Plato argues that imitative poetry is at a third remove from truth and feeds the passions, so it is banished from the ideal city except for hymns to gods and praise of good men.
+- *The Dialogues of Plato, Vol. IV: Charmides and Other Dialogues*, Plato (tr. B. Jowett, Edition De Luxe): In the Ion Socrates argues that the rhapsode and poet speak not by art or knowledge but by divine inspiration, like iron rings hanging from a magnet.
 - *The Dyer’s Hand*, W. H. Auden: Auden holds that a poem is a verbal society ordered by the poet, and reflects on poetry as craft and vocation.
 - *The New Pocket Anthology of American Verse*, Edited by Oscar Williams: Oscar Williams's pocket anthology spans American verse from colonial times to the mid-twentieth century.
 - *The New Science*, Giambattista Vico (tr. Thomas Goddard Bergin and Max Harold Fisch): Vico's 'poetic wisdom' holds that the first humans were poets who spoke in images; his 'Discovery of the True Homer' treats Homer as the collective voice of the Greek people.
@@ -370,6 +390,8 @@
 - *History of Political Philosophy*, Edited by Leo Strauss and Joseph Cropsey: Strauss and Cropsey's contributors survey political philosophy from Thucydides and Plato to Dewey and Heidegger, emphasizing the classical question of the best regime.
 - *Major Works, Vol. I*, Joseph de Maistre: Maistre holds that constitutions cannot be written by reason and that sovereignty rests on divine providence.
 - *Political Essays*, James Russell Lowell: Lowell argues that American democracy depends on an educated public conscience, and judges Lincoln and the Union cause by that standard.
+- *The Dialogues of Plato, Vol. II: The Republic*, Plato (tr. B. Jowett, Edition De Luxe): Jowett's translation: Plato builds an ideal city of rulers, auxiliaries and producers ruled by philosopher-kings, and traces its decline through timocracy, oligarchy and democracy to tyranny.
+- *The Dialogues of Plato, Vol. IV: Charmides and Other Dialogues*, Plato (tr. B. Jowett, Edition De Luxe): The selections from the Laws treat the origin of government, the virtuous tyrant and the 'second-best' state governed by law.
 - *The Essential Works of Lenin*, V. I. Lenin: Lenin's State and Revolution holds that the bourgeois state must be smashed and will wither away under communism.
 - *The New Radicalism in America, 1889–1963: The Intellectual as a Social Type*, Christopher Lasch: Lasch criticizes progressive and liberal intellectuals who confused social reform with cultural and personal liberation, and who sought influence through the managerial state rather than independent criticism.
 - *The Republic*, Plato (tr. Desmond Lee, Penguin Classics): Plato builds an ideal city of rulers, auxiliaries and producers ruled by philosopher-kings, and traces its decline through timocracy, oligarchy and democracy to tyranny.
@@ -386,6 +408,7 @@
 - *Mark Twain’s Wound: A Casebook*, Edited by Lewis Leary: Leary's casebook debates Van Wyck Brooks's claim that Twain's creative psyche was wounded by a repressive genteel culture.
 - *On the Genealogy of Morals*, Friedrich Nietzsche: Nietzsche analyzes 'bad conscience' as instinct turned inward once humans were enclosed in society.
 - *The Culture of Narcissism: American Life in an Age of Diminishing Expectations*, Christopher Lasch: Lasch adapts the psychoanalytic theory of narcissism (Kernberg, Kohut) to diagnose American culture.
+- *The Dialogues of Plato, Vol. II: The Republic*, Plato (tr. B. Jowett, Edition De Luxe): Jowett's translation: Plato divides the soul into reason, spirit and appetite, and holds that psychological health is reason ruling the other two.
 - *The Earth Has a Soul*, C. G. Jung, edited by Meredith Sabini: Sabini's selection gathers Jung's view that the psyche is rooted in nature and that modern rootlessness is a psychological wound.
 - *The Key to Understand C. G. Jung*, Benoit Rousseau: An introductory guide to Jung's archetypes, collective unconscious, psychological types and individuation.
 - *The Republic*, Plato (tr. Desmond Lee, Penguin Classics): Plato divides the soul into reason, spirit and appetite, and holds that psychological health is reason ruling the other two.
@@ -467,6 +490,7 @@
 - *Essays and Lectures*, Ralph Waldo Emerson (Library of America): Emerson posits an Over-Soul, a universal mind in which every person participates, so that intuition gives direct access to the divine source behind nature.
 - *Ethics*, Benedict de Spinoza: Spinoza identifies God with the one infinite substance (Deus sive Natura), of which minds and bodies are modes; nothing exists or is conceived outside it.
 - *Process and Reality, corrected edition*, Alfred North Whitehead: Whitehead rejects a static Absolute: God has a primordial nature (the envisagement of all possibilities) and a consequent nature that receives and preserves the world's becoming.
+- *The Dialogues of Plato, Vol. II: The Republic*, Plato (tr. B. Jowett, Edition De Luxe): Jowett's translation: Plato's Form of the Good, compared to the sun, is the source of both the being and the intelligibility of all that is known.
 - *The Philosophy of History*, G. W. F. Hegel (tr. J. Sibree): Hegel holds that world history is the rational self-unfolding of Spirit (Geist) toward consciousness of its own freedom, so that 'the real is rational' at the scale of history.
 - *The Republic*, Plato (tr. Desmond Lee, Penguin Classics): Plato's Form of the Good, compared to the sun, is the source of both the being and the intelligibility of all that is known.
 - *Time and Eternity*, Walter Terence Stace: Stace argues that the eternal, as known in mystical experience, is a different order from the temporal and cannot be reached or refuted by naturalistic reasoning about the time-order.
@@ -527,6 +551,7 @@
 ## Utopia and the Ideal Society
 
 - *Hamann’s Poetical Works / Schriften*, J. G. Hamann: Swift's Houyhnhnms parody the rationally ordered utopia, leaving Gulliver unable to live among humans.
+- *The Dialogues of Plato, Vol. II: The Republic*, Plato (tr. B. Jowett, Edition De Luxe): Jowett's translation: Plato's city in words, with common property and family among the guardians and rule by philosophers, is the founding Western blueprint of an ideal society.
 - *The Republic*, Plato (tr. Desmond Lee, Penguin Classics): Plato's city in words, with common property and family among the guardians and rule by philosophers, is the founding Western blueprint of an ideal society.
 
 ## Per-book index
@@ -634,6 +659,8 @@
 - *The Complete Poetry and Prose of William Blake*, William Blake: Mysticism, Transcendentalism and Romanticism
 - *The Culture of Narcissism: American Life in an Age of Diminishing Expectations*, Christopher Lasch: American Culture and Society, Critique of Modernity, Psychology and the Unconscious
 - *The Decline of the West, Vol. II*, Oswald Spengler: Authority, Tradition and Counter-Revolution, Civilization, Rise and Decline, Critique of Modernity, Philosophy of History
+- *The Dialogues of Plato, Vol. II: The Republic*, Plato (tr. B. Jowett, Edition De Luxe): Aesthetics and Art, Ancient Greece and Rome, Being and Ontology, Death and Mortality, Education, Ethics and Virtue, Justice, Knowledge and Reason, Myth and Symbol, Poetry and Poetics, Political Philosophy and the State, Psychology and the Unconscious, The Absolute and Spirit, Utopia and the Ideal Society
+- *The Dialogues of Plato, Vol. IV: Charmides and Other Dialogues*, Plato (tr. B. Jowett, Edition De Luxe): Ancient Greece and Rome, Being and Ontology, Education, Ethics and Virtue, Justice, Knowledge and Reason, Love, Myth and Symbol, Nature, Poetry and Poetics, Political Philosophy and the State
 - *The Divine Comedy*, Dante Alighieri: God and the Divine, Love, Renaissance and Humanism, Sin, Evil and the Fall
 - *The Dramatic Works of William Shakespeare, Vol. II (Hartford, 1832)*, William Shakespeare: Tragedy
 - *The Dyer’s Hand*, W. H. Auden: Literary Criticism, Poetry and Poetics

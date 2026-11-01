@@ -15582,7 +15582,112 @@ export const enrichments = {
         "why": "Aristotle's critique of the Republic's ideal city."
       }
     ],
-    "otherByAuthor": []
+    "otherByAuthor": [
+      {
+        "title": "The Dialogues of Plato, Vol. II: The Republic",
+        "author": "Plato",
+        "cover": "covers/philosophy-52.jpg",
+        "bookId": "philosophy-52",
+        "source": "shelf",
+        "why": "Jowett’s Republic in your Edition De Luxe set."
+      },
+      {
+        "title": "The Dialogues of Plato, Vol. IV: Charmides and Other Dialogues",
+        "author": "Plato",
+        "cover": "covers/philosophy-53.jpg",
+        "bookId": "philosophy-53",
+        "source": "shelf",
+        "why": "The early virtue dialogues, Gorgias, Theaetetus and Timaeus in your Jowett set."
+      }
+    ]
+  },
+  "philosophy-52": {
+    "longDescription": "Benjamin Jowett's Republic, the Victorian translation that taught generations of English readers their Plato. Socrates answers Thrasymachus's claim that justice is the advantage of the stronger, then, challenged by Glaucon and Adeimantus, builds a city in words to find justice writ large: rulers, auxiliaries and producers, each doing its own work, mirrored in a soul where reason governs spirit and appetite.\n\nThe central books argue that philosophers must rule, and explain the Form of the Good through the sun, the divided line and the cave; later books trace the decline from timocracy to tyranny, banish imitative poetry and close with the Myth of Er. This copy is Volume II of the four-volume National Library Company 'Edition De Luxe' (New York, c. 1900), limited to one thousand sets.",
+    "author": {
+      "name": "Plato",
+      "bio": "Plato (c. 428–348 BC) was an Athenian philosopher, student of Socrates and teacher of Aristotle. He founded the Academy, and his dialogues, from the Apology and Symposium to the Republic and Laws, laid the foundations of Western philosophy.",
+      "photo": "authors/OL12823A.jpg"
+    },
+    "similar": [
+      {
+        "title": "Laws",
+        "author": "Plato",
+        "cover": null,
+        "bookId": null,
+        "source": "explore",
+        "why": "Plato's late, more practical blueprint for a city; selections are in your Vol. IV."
+      },
+      {
+        "title": "Politics",
+        "author": "Aristotle",
+        "cover": null,
+        "bookId": null,
+        "source": "explore",
+        "why": "Aristotle's critique of the Republic's ideal city."
+      }
+    ],
+    "otherByAuthor": [
+      {
+        "title": "The Republic",
+        "author": "Plato",
+        "cover": "covers/philosophy-50.jpg",
+        "bookId": "philosophy-50",
+        "source": "shelf",
+        "why": "The Penguin Desmond Lee translation, also on your shelf."
+      },
+      {
+        "title": "The Dialogues of Plato, Vol. IV: Charmides and Other Dialogues",
+        "author": "Plato",
+        "cover": "covers/philosophy-53.jpg",
+        "bookId": "philosophy-53",
+        "source": "shelf",
+        "why": "The early virtue dialogues, Gorgias, Theaetetus and Timaeus in your Jowett set."
+      }
+    ]
+  },
+  "philosophy-53": {
+    "longDescription": "The fourth volume of the National Library Company 'Edition De Luxe' Jowett Plato (New York, c. 1900, limited to one thousand sets). Part One holds the Socratic dialogues on the virtues: the Charmides on temperance, the Lysis on friendship, the Laches on courage, the Protagoras on whether virtue is one and can be taught, the Euthydemus against eristic sophists, and the Ion on the poet's divine inspiration.\n\nPart Two gives the Gorgias (the good man desires not a long but a virtuous life), Alcibiades I, the Parmenides' critique of the Forms, the Theaetetus on knowledge, the Sophist on being and not-being, the Timaeus' account of the cosmos, the Critias' Atlantis, and selections from the Laws on education, the origin of government and the second-best state, each with Jowett's introduction.",
+    "author": {
+      "name": "Plato",
+      "bio": "Plato (c. 428–348 BC) was an Athenian philosopher, student of Socrates and teacher of Aristotle. He founded the Academy, and his dialogues, from the Apology and Symposium to the Republic and Laws, laid the foundations of Western philosophy.",
+      "photo": "authors/OL12823A.jpg"
+    },
+    "similar": [
+      {
+        "title": "The Last Days of Socrates",
+        "author": "Plato",
+        "cover": null,
+        "bookId": null,
+        "source": "explore",
+        "why": "Vol. III of this set: Euthyphro, Apology, Crito, Phaedo."
+      },
+      {
+        "title": "Nicomachean Ethics",
+        "author": "Aristotle",
+        "cover": null,
+        "bookId": null,
+        "source": "explore",
+        "why": "Aristotle's answer to the Socratic questions about courage, temperance and friendship."
+      }
+    ],
+    "otherByAuthor": [
+      {
+        "title": "The Republic",
+        "author": "Plato",
+        "cover": "covers/philosophy-50.jpg",
+        "bookId": "philosophy-50",
+        "source": "shelf",
+        "why": "The Penguin Desmond Lee translation, also on your shelf."
+      },
+      {
+        "title": "The Dialogues of Plato, Vol. II: The Republic",
+        "author": "Plato",
+        "cover": "covers/philosophy-52.jpg",
+        "bookId": "philosophy-52",
+        "source": "shelf",
+        "why": "Jowett’s Republic in your Edition De Luxe set."
+      }
+    ]
   },
   "philosophy-51": {
     "longDescription": "Giambattista Vico's New Science (first edition 1725; the definitive third edition 1744) sets out a 'new science' of the common nature of nations. Against Descartes, Vico argues that we can have true knowledge only of what we have made (verum ipsum factum), and so the civil world of laws, languages and institutions is more knowable than nature.\n\nHe traces every gentile nation through three ages: of gods, when people thought in vivid poetic images and feared thunder as Jove; of heroes, ruled by aristocratic fathers; and of men, ruled by reason and equal laws, until decline brings a return (ricorso) to barbarism. Book Three's 'Discovery of the True Homer' reads the Homeric poems as the collective voice of the Greek people. This is the Cornell University Press translation by Thomas Goddard Bergin and Max Harold Fisch, from the 1744 edition, with the 'Practic of the New Science'.",

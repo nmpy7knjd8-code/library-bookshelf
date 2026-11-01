@@ -1881,6 +1881,32 @@ export const covers = {
     "gap": false,
     "note": "Vintage Books paperback, Walter Kaufmann translation (ISBN 9780394703695)"
   },
+  "philosophy-52": {
+    "cover": "covers/philosophy-52.jpg",
+    "spine": "covers/philosophy-52.jpg",
+    "source": "Owner photo",
+    "sourceUrl": null,
+    "coverId": null,
+    "match": {
+      "title": "The Dialogues of Plato, Vol. II: The Republic",
+      "author": "Plato"
+    },
+    "gap": false,
+    "note": "National Library Co. Edition De Luxe; title page from Garrett's Vol. IV photo with the volume line reset for Vol. II"
+  },
+  "philosophy-53": {
+    "cover": "covers/philosophy-53.jpg",
+    "spine": "covers/philosophy-53.jpg",
+    "source": "Owner photo",
+    "sourceUrl": null,
+    "coverId": null,
+    "match": {
+      "title": "The Dialogues of Plato, Vol. IV: Charmides and Other Dialogues",
+      "author": "Plato"
+    },
+    "gap": false,
+    "note": "National Library Co. Edition De Luxe; cropped from Garrett's photo of the title page"
+  },
   "philosophy-51": {
     "cover": "covers/philosophy-51.jpg",
     "spine": "covers/philosophy-51.jpg",

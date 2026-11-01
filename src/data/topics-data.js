@@ -36,6 +36,10 @@ export const TOPICS = {
 [
 "philosophy-50",
 "Plato holds that art is imitation of appearances and morally dangerous, the founding statement of the 'ancient quarrel between philosophy and poetry'."
+],
+[
+"philosophy-52",
+"Jowett's translation: Plato holds that art is imitation of appearances and morally dangerous, the founding statement of the 'ancient quarrel between philosophy and poetry'."
 ]
 ],
 "American Culture and Society": [
@@ -154,6 +158,14 @@ export const TOPICS = {
 [
 "philosophy-51",
 "Vico draws heavily on Roman law and early Roman history, and on Homer, to reconstruct the heroic age of the Greeks and Romans."
+],
+[
+"philosophy-52",
+"Jowett's translation: Set in the Piraeus, the dialogue reflects Athenian debates about democracy, Sparta and the sophists."
+],
+[
+"philosophy-53",
+"The dialogues sketch Athenian life among sophists, generals and noble youths such as Charmides, Critias and Alcibiades."
 ]
 ],
 "Authority, Tradition and Counter-Revolution": [
@@ -214,6 +226,14 @@ export const TOPICS = {
 [
 "philosophy-50",
 "Plato holds that the Forms are fully real, while sensible things are only images of them, as the shadows in the cave are images of objects."
+],
+[
+"philosophy-52",
+"Jowett's translation: Plato holds that the Forms are fully real, while sensible things are only images of them, as the shadows in the cave are images of objects."
+],
+[
+"philosophy-53",
+"The Parmenides turns sharp objections against the theory of Forms, and the Sophist redefines not-being as difference so that falsehood becomes possible."
 ]
 ],
 "Biography and Character": [
@@ -472,6 +492,10 @@ export const TOPICS = {
 [
 "philosophy-50",
 "Plato argues for the soul's immortality and ends with the Myth of Er, in which souls are judged after death and choose their next lives."
+],
+[
+"philosophy-52",
+"Jowett's translation: Plato argues for the soul's immortality and ends with the Myth of Er, in which souls are judged after death and choose their next lives."
 ]
 ],
 "Education": [
@@ -494,6 +518,14 @@ export const TOPICS = {
 [
 "philosophy-50",
 "Plato outlines the guardians' education, from censored music and gymnastics to mathematics and dialectic, and defines education as turning the soul toward the light rather than filling it with knowledge."
+],
+[
+"philosophy-52",
+"Jowett's translation: Plato outlines the guardians' education, from censored music and gymnastics to mathematics and dialectic, and defines education as turning the soul toward the light rather than filling it with knowledge."
+],
+[
+"philosophy-53",
+"The Laws selections define true education as training in virtue from youth and set out the education of the young."
 ]
 ],
 "Enlightenment": [
@@ -550,6 +582,14 @@ export const TOPICS = {
 [
 "philosophy-50",
 "Plato argues that virtue is the soul's inner harmony (wisdom, courage, moderation and justice) and that justice is worth choosing for its own sake, not just for its rewards."
+],
+[
+"philosophy-52",
+"Jowett's translation: Plato argues that virtue is the soul's inner harmony (wisdom, courage, moderation and justice) and that justice is worth choosing for its own sake, not just for its rewards."
+],
+[
+"philosophy-53",
+"The Charmides (temperance), Laches (courage) and Protagoras (the unity of virtue and whether it can be taught) test definitions of the virtues and end in aporia, pointing toward virtue as a kind of knowledge."
 ]
 ],
 "Existence and Authenticity": [
@@ -724,6 +764,14 @@ export const TOPICS = {
 [
 "philosophy-10",
 "Aristotle treats justice as the complete virtue in relation to others, distinguishing distributive from corrective justice."
+],
+[
+"philosophy-52",
+"Jowett's translation: Socrates rejects Thrasymachus's view that justice is the advantage of the stronger, defining justice as each part of the city and of the soul doing its own work, and argues that the just life is happier than the unjust."
+],
+[
+"philosophy-53",
+"In the Gorgias Socrates holds that it is better to suffer injustice than to do it, against Callicles' praise of the strong man's appetites."
 ]
 ],
 "Knowledge and Reason": [
@@ -766,6 +814,14 @@ export const TOPICS = {
 [
 "philosophy-51",
 "Against Descartes, Vico holds that we can truly know only what we have made (verum ipsum factum), so the civil world, made by humans, is more knowable than nature."
+],
+[
+"philosophy-52",
+"Jowett's translation: Plato distinguishes knowledge of the unchanging Forms from opinion about the changing sensible world, through the divided line and the allegory of the cave."
+],
+[
+"philosophy-53",
+"The Theaetetus examines and rejects knowledge as perception, as true opinion and as true opinion with an account."
 ]
 ],
 "Language and Meaning": [
@@ -880,6 +936,10 @@ export const TOPICS = {
 [
 "literature-0",
 "Zosima teaches that hell is 'the suffering of being unable to love' and preaches active love."
+],
+[
+"philosophy-53",
+"The Lysis asks what friendship (philia) is, whether like loves like or opposite loves opposite, and leaves the question open."
 ]
 ],
 "Milton": [
@@ -962,6 +1022,14 @@ export const TOPICS = {
 [
 "philosophy-51",
 "Vico reads myths as 'true narrations' of early peoples, who thought in vivid poetic universals: Jove, for instance, is the first gentiles' image of the thundering sky."
+],
+[
+"philosophy-52",
+"Jowett's translation: Plato uses myths of his own, the 'noble lie' of metals and the Myth of Er on judgment and reincarnation, to convey what argument cannot."
+],
+[
+"philosophy-53",
+"The Critias tells the myth of Atlantis, the island empire swallowed by the sea after its war with ancient Athens."
 ]
 ],
 "Nature": [
@@ -988,6 +1056,10 @@ export const TOPICS = {
 [
 "philosophy-32",
 "Whitehead treats nature as a web of experiential processes rather than inert matter."
+],
+[
+"philosophy-53",
+"The Timaeus presents the cosmos as the work of a divine craftsman shaping the four elements on mathematical models."
 ]
 ],
 "Phenomenology": [
@@ -1086,6 +1158,14 @@ export const TOPICS = {
 [
 "philosophy-51",
 "Vico's 'poetic wisdom' holds that the first humans were poets who spoke in images; his 'Discovery of the True Homer' treats Homer as the collective voice of the Greek people."
+],
+[
+"philosophy-52",
+"Jowett's translation: Plato argues that imitative poetry is at a third remove from truth and feeds the passions, so it is banished from the ideal city except for hymns to gods and praise of good men."
+],
+[
+"philosophy-53",
+"In the Ion Socrates argues that the rhapsode and poet speak not by art or knowledge but by divine inspiration, like iron rings hanging from a magnet."
 ]
 ],
 "Political Philosophy and the State": [
@@ -1120,6 +1200,14 @@ export const TOPICS = {
 [
 "history-28",
 "Lasch criticizes progressive and liberal intellectuals who confused social reform with cultural and personal liberation, and who sought influence through the managerial state rather than independent criticism."
+],
+[
+"philosophy-52",
+"Jowett's translation: Plato builds an ideal city of rulers, auxiliaries and producers ruled by philosopher-kings, and traces its decline through timocracy, oligarchy and democracy to tyranny."
+],
+[
+"philosophy-53",
+"The selections from the Laws treat the origin of government, the virtuous tyrant and the 'second-best' state governed by law."
 ]
 ],
 "Prussia and Germany": [
@@ -1160,6 +1248,10 @@ export const TOPICS = {
 [
 "philosophy-50",
 "Plato divides the soul into reason, spirit and appetite, and holds that psychological health is reason ruling the other two."
+],
+[
+"philosophy-52",
+"Jowett's translation: Plato divides the soul into reason, spirit and appetite, and holds that psychological health is reason ruling the other two."
 ]
 ],
 "Renaissance and Humanism": [
@@ -1384,6 +1476,10 @@ export const TOPICS = {
 [
 "philosophy-50",
 "Plato's Form of the Good, compared to the sun, is the source of both the being and the intelligibility of all that is known."
+],
+[
+"philosophy-52",
+"Jowett's translation: Plato's Form of the Good, compared to the sun, is the source of both the being and the intelligibility of all that is known."
 ]
 ],
 "The Novel and Modern Fiction": [
@@ -1546,6 +1642,10 @@ export const TOPICS = {
 [
 "literature-40",
 "Swift's Houyhnhnms parody the rationally ordered utopia, leaving Gulliver unable to live among humans."
+],
+[
+"philosophy-52",
+"Jowett's translation: Plato's city in words, with common property and family among the guardians and rule by philosophers, is the founding Western blueprint of an ideal society."
 ]
 ]
 }
