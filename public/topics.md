@@ -1,6 +1,6 @@
 # Topic Index of Garrett's Library
 
-56 topics, 152 books. Live: https://nmpy7knjd8-code.github.io/library-bookshelf/topics.html
+56 topics, 153 books. Live: https://nmpy7knjd8-code.github.io/library-bookshelf/topics.html
 
 ## Aesthetics and Art
 
@@ -163,6 +163,7 @@
 - *The Iliad*, Homer: The Iliad confronts heroic glory with death, culminating in Priam and Achilles grieving together.
 - *The Republic*, Plato (tr. Desmond Lee, Penguin Classics): Plato argues for the soul's immortality and ends with the Myth of Er, in which souls are judged after death and choose their next lives.
 - *The Tragedy of King Lear*, William Shakespeare (intro & notes by Mary Barron): Lear's suffering and Cordelia's death present a world in which justice and consolation may fail.
+- *Wuthering Heights*, Emily Brontë: Death and haunting run through the novel, from Catherine's ghost at the window to Heathcliff's longing to be buried with her.
 
 ## Education
 
@@ -309,6 +310,7 @@
 - *The Brothers Karamazov*, Fyodor Dostoevsky: Zosima teaches that hell is 'the suffering of being unable to love' and preaches active love.
 - *The Dialogues of Plato, Vol. IV: Charmides and Other Dialogues*, Plato (tr. B. Jowett, Edition De Luxe): The Lysis asks what friendship (philia) is, whether like loves like or opposite loves opposite, and leaves the question open.
 - *The Divine Comedy*, Dante Alighieri: Dante's love for Beatrice leads him toward divine love.
+- *Wuthering Heights*, Emily Brontë: Brontë makes the bond of Catherine and Heathcliff ('I am Heathcliff') a love beyond marriage, society and death, more like shared identity than romance.
 
 ## Milton
 
@@ -349,6 +351,7 @@
 - *The Dialogues of Plato, Vol. IV: Charmides and Other Dialogues*, Plato (tr. B. Jowett, Edition De Luxe): The Timaeus presents the cosmos as the work of a divine craftsman shaping the four elements on mathematical models.
 - *The Earth Has a Soul*, C. G. Jung, edited by Meredith Sabini: Jung argues that modern people suffer from a severed relation to nature and should restore it through soul and instinct.
 - *Walden and Other Writings*, Henry David Thoreau: Thoreau finds spiritual and moral truth in close, daily observation of nature at Walden.
+- *Wuthering Heights*, Emily Brontë: The wild Yorkshire moors around the house mirror the passions of the characters, against the cultivated calm of Thrushcross Grange.
 
 ## Phenomenology
 
@@ -506,6 +509,7 @@
 - *The Name of the Rose*, Umberto Eco: Eco's novel uses a medieval murder mystery to explore signs, interpretation and the danger of laughter to authority.
 - *Three Complete Novels*, Nathaniel Hawthorne: Hawthorne's novels treat New England's Puritan past as a source of moral romance.
 - *Ulysses*, James Joyce: Joyce's Ulysses follows one Dublin day as a modern Odyssey, using stream of consciousness and shifting styles.
+- *Wuthering Heights*, Emily Brontë: Brontë's novel uses nested narrators (Lockwood, Nelly Dean) and a two-generation structure, an unusually complex form for an 1847 novel.
 
 ## The Sacred and the Holy
 
@@ -541,6 +545,7 @@
 - *The Essential Goethe*, Johann Wolfgang von Goethe: Goethe's writings, from Werther to Faust, move from Sturm und Drang toward a classical balance of striving and limit.
 - *The Romantic Rebellion*, Kenneth Clark: Clark presents Romanticism in art as a revolt of feeling, imagination and the sublime against classical order.
 - *Walden and Other Writings*, Henry David Thoreau: Thoreau grounds transcendentalism in daily practice, reading Walden Pond as a living scripture.
+- *Wuthering Heights*, Emily Brontë: A late Romantic novel of elemental passion, revenge and the sublime landscape, often read beside Byron and the Gothic.
 
 ## Travel
 
@@ -708,6 +713,7 @@
 - *Warren French’s biography of John Steinbeck*, Warren French: Biography and Character
 - *Whatever Is Moving*, Howard Moss: Literary Criticism, Poetry and Poetics
 - *Wheelock’s Latin*, Frederic M. Wheelock: Ancient Greece and Rome, Language and Meaning
+- *Wuthering Heights*, Emily Brontë: Death and Mortality, Love, Nature, The Novel and Modern Fiction, Transcendentalism and Romanticism
 
 ## Not indexed (contents not confirmed)
 

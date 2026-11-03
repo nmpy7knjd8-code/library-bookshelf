@@ -87,3 +87,4 @@
 | William Hazlitt | [Q126596](https://www.wikidata.org/wiki/Q126596) | [John Hazlitt Portrait of William Hazlitt.jpg](https://commons.wikimedia.org/wiki/File:John_Hazlitt_Portrait_of_William_Hazlitt.jpg) | Public domain | John Hazlitt |
 | William Shakespeare | [Q692](https://www.wikidata.org/wiki/Q692) | [Shakespeare.jpg](https://commons.wikimedia.org/wiki/File:Shakespeare.jpg) | Public domain | Attributed to John Taylor |
 | Émile Faguet | [Q551543](https://www.wikidata.org/wiki/Q551543) | [CFP-2 Faguet (2).jpg](https://commons.wikimedia.org/wiki/File:CFP-2_Faguet_(2).jpg) | Public domain | Félix Potin company (1908) |
+| Emily Brontë | [Q80137](https://www.wikidata.org/wiki/Q80137) | [Emily Brontë cropped.jpg](https://commons.wikimedia.org/wiki/File:Emily_Bront%C3%AB_cropped.jpg) | Public domain | Branwell Brontë |

@@ -1,5 +1,9 @@
 // Author portraits: matched by verified Wikidata QID; images from Wikimedia Commons (see public/authors/portraits/CREDITS.md).
 export const PORTRAITS = {
+ "Emily Brontë": {
+  "f": "emily-bront.webp",
+  "qid": "Q80137"
+ },
  "Albert Camus": {
   "f": "albert-camus.webp",
   "qid": "Q34670"

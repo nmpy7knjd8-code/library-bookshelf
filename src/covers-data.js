@@ -1959,6 +1959,19 @@ export const covers = {
     "gap": false,
     "note": "Vintage Books paperback, the Corrected Text (ISBN 9780394743127)"
   },
+  "literature-58": {
+    "cover": "covers/literature-58.jpg",
+    "spine": "covers/literature-58.jpg",
+    "source": "Open Library",
+    "sourceUrl": "https://covers.openlibrary.org/b/isbn/9780141439556-L.jpg",
+    "coverId": 109038,
+    "match": {
+      "title": "Wuthering Heights",
+      "author": "Emily Brontë"
+    },
+    "gap": false,
+    "note": "Penguin Classics paperback, ed. Pauline Nestor, ISBN 9780141439556"
+  },
   "essays-13": {
     "cover": "covers/essays-13.jpg",
     "spine": "covers/essays-13.jpg",

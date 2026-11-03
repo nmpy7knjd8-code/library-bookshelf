@@ -496,6 +496,10 @@ export const TOPICS = {
 [
 "philosophy-52",
 "Jowett's translation: Plato argues for the soul's immortality and ends with the Myth of Er, in which souls are judged after death and choose their next lives."
+],
+[
+"literature-58",
+"Death and haunting run through the novel, from Catherine's ghost at the window to Heathcliff's longing to be buried with her."
 ]
 ],
 "Education": [
@@ -940,6 +944,10 @@ export const TOPICS = {
 [
 "philosophy-53",
 "The Lysis asks what friendship (philia) is, whether like loves like or opposite loves opposite, and leaves the question open."
+],
+[
+"literature-58",
+"Brontë makes the bond of Catherine and Heathcliff ('I am Heathcliff') a love beyond marriage, society and death, more like shared identity than romance."
 ]
 ],
 "Milton": [
@@ -1060,6 +1068,10 @@ export const TOPICS = {
 [
 "philosophy-53",
 "The Timaeus presents the cosmos as the work of a divine craftsman shaping the four elements on mathematical models."
+],
+[
+"literature-58",
+"The wild Yorkshire moors around the house mirror the passions of the characters, against the cultivated calm of Thrushcross Grange."
 ]
 ],
 "Phenomenology": [
@@ -1518,6 +1530,10 @@ export const TOPICS = {
 [
 "literature-31",
 "Maurois surveys the French novel and essay from Proust's memory to Camus's absurd."
+],
+[
+"literature-58",
+"Brontë's novel uses nested narrators (Lockwood, Nelly Dean) and a two-generation structure, an unusually complex form for an 1847 novel."
 ]
 ],
 "The Sacred and the Holy": [
@@ -1618,6 +1634,10 @@ export const TOPICS = {
 [
 "literature-8",
 "Goethe's writings, from Werther to Faust, move from Sturm und Drang toward a classical balance of striving and limit."
+],
+[
+"literature-58",
+"A late Romantic novel of elemental passion, revenge and the sublime landscape, often read beside Byron and the Gothic."
 ]
 ],
 "Travel": [

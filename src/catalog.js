@@ -1022,6 +1022,13 @@ export const shelves = [
         description:
           'Joyce’s modernist epic follows Leopold Bloom, Stephen Dedalus, and Molly Bloom through a single Dublin day, 16 June 1904, each episode shadowing a book of the Odyssey in a different style. This Vintage paperback prints the Gabler “Corrected Text.” The novel remade what fiction could do with consciousness, language, and the ordinary day.',
       },
+      {
+        title: 'Wuthering Heights',
+        spine: 'Wuthering Heights',
+        author: 'Emily Brontë',
+        description:
+          'Emily Brontë’s only novel (1847), in the Penguin Classics edition edited by Pauline Nestor with a preface by Lucasta Miller. Told through Lockwood and the housekeeper Nelly Dean, it follows the consuming bond between Catherine Earnshaw and the foundling Heathcliff, and his revenge across two generations of the Earnshaws and Lintons on the Yorkshire moors.',
+      },
     ],
   },
   {

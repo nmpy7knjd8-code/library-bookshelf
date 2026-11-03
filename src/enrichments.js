@@ -9714,6 +9714,57 @@ export const enrichments = {
     ],
     "otherByAuthor": []
   },
+  "literature-58": {
+    "longDescription": "Wuthering Heights (1847), Emily Brontë’s only novel, is told by the visitor Lockwood and the housekeeper Nelly Dean. The foundling Heathcliff, brought to the moorland farmhouse of the Earnshaws, forms an all-consuming bond with Catherine Earnshaw; when she marries the gentle Edgar Linton, he takes a long revenge on both families, which only the next generation, Cathy and Hareton, begins to undo.\n\nThis Penguin Classics paperback (ISBN 9780141439556) is edited by Pauline Nestor, with a preface by Lucasta Miller.",
+    "author": {
+      "name": "Emily Brontë",
+      "bio": "Emily Brontë (1818–1848) was an English novelist and poet, the sister of Charlotte and Anne Brontë, who grew up at Haworth parsonage on the Yorkshire moors. She published poems as ‘Ellis Bell’ and her only novel, Wuthering Heights, in 1847, and died of tuberculosis the following year at thirty.",
+      "photo": "authors/OL24529A.jpg"
+    },
+    "similar": [
+      {
+        "title": "Jane Eyre",
+        "author": "Charlotte Brontë",
+        "cover": null,
+        "bookId": null,
+        "source": "explore",
+        "why": "Her sister’s novel of the same year, a governess’s passion and independence."
+      },
+      {
+        "title": "Frankenstein",
+        "author": "Mary Shelley",
+        "cover": null,
+        "bookId": null,
+        "source": "explore",
+        "why": "Gothic outsider, revenge and nature’s sublime."
+      },
+      {
+        "title": "Poems of Byron, Vol. II",
+        "author": "Lord Byron",
+        "cover": "covers/literature-13.jpg",
+        "bookId": "literature-13",
+        "source": "shelf",
+        "why": "The Byronic hero Heathcliff descends from, already on this shelf."
+      },
+      {
+        "title": "The Tragedy of King Lear",
+        "author": "William Shakespeare",
+        "cover": "covers/literature-56.jpg",
+        "bookId": "literature-56",
+        "source": "shelf",
+        "why": "Storm, heath and family cruelty, already on this shelf."
+      }
+    ],
+    "otherByAuthor": [
+      {
+        "title": "The Complete Poems",
+        "author": "Emily Brontë",
+        "cover": null,
+        "bookId": null,
+        "source": "explore"
+      }
+    ]
+  },
   "literature-6": {
     "longDescription": "A collected volume of Hawthorne’s major fiction—romances of sin, guilt, and New England conscience. Allegory and psychological shadow mark his Puritan inheritance. The omnibus suits readers wanting his novelistic work in one binding. This shelf copy sits among related works in literature, literary criticism, and poetry, inviting comparison of style, argument, and historical moment. Readers often approach it both as a self-contained classic and as a node in a longer conversation—one that rewards slow reading, annotation, and return visits across years.",
     "author": {
