@@ -537,6 +537,7 @@ const DRAWER_ICONS = {
   paths: '<path d="M5 19c4 0 4-6 7-6s3-6 7-6"/><circle cx="5" cy="19" r="1.6"/><circle cx="19" cy="7" r="1.6"/>',
   ask: '<circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/>',
   topics: '<path d="M6 4h9l3 3v13H6z"/><path d="M9 10h6M9 14h6"/>',
+  sources: '<path d="M12 21s6-5.2 6-10a6 6 0 1 0-12 0c0 4.8 6 10 6 10z"/><circle cx="12" cy="11" r="2"/>',
 }
 function drawerIcon(k) {
   return `<svg class="drawer-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${DRAWER_ICONS[k]}</svg>`
@@ -547,6 +548,7 @@ const DRAWER_DESC = {
   paths: 'Guided routes through the shelves',
   ask: 'Search every book and topic',
   topics: 'The full subject index',
+  sources: 'Where each book came from',
 }
 function syncDrawer() {
   document.querySelectorAll('.drawer-item[data-view]').forEach((b) => {
@@ -593,6 +595,7 @@ function mountDrawer() {
       ${VIEWS.slice(3).map(([v, label]) => `<button type="button" class="drawer-item" data-view="${v}">${drawerIcon(v)}<span><b>${label}</b><small>${DRAWER_DESC[v]}</small></span></button>`).join('')}
       <div class="drawer-sep"></div>
       <a class="drawer-item" href="${import.meta.env.BASE_URL}topics.html">${drawerIcon('topics')}<span><b>Topic index</b><small>${DRAWER_DESC.topics}</small></span></a>
+      <a class="drawer-item" href="${import.meta.env.BASE_URL}sources.html">${drawerIcon('sources')}<span><b>Where from</b><small>${DRAWER_DESC.sources}</small></span></a>
     </nav>
   </aside>`
   document.body.append(btn, d)
@@ -967,6 +970,8 @@ function buildAppHtml() {
       <span>${shelfActive ? 'Bookshelf' : activeView === 'authors' ? 'Authors' : activeView === 'covers' ? 'Cover gallery' : VIEWS.find(([v]) => v === activeView)[1]}</span>
       <span aria-hidden="true">·</span>
       <a href="${import.meta.env.BASE_URL}topics.html" style="color:inherit">Topic index</a>
+      <span aria-hidden="true">·</span>
+      <a href="${import.meta.env.BASE_URL}sources.html" style="color:inherit">Where from</a>
     </footer>
 
     <div class="panel-backdrop" id="panel-backdrop" hidden data-close></div>

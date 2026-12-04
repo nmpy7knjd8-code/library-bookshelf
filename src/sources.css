@@ -1,0 +1,171 @@
+:root {
+  color-scheme: light;
+  --bg: #f6f1e7;
+  --ink: #1c1915;
+  --muted: #6f675e;
+  --line: #ddd2c2;
+  --card: #fffdf8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+}
+
+body {
+  min-height: 100dvh;
+  background: var(--bg);
+  color: var(--ink);
+  font: 17px/1.35 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  padding:
+    env(safe-area-inset-top)
+    env(safe-area-inset-right)
+    env(safe-area-inset-bottom)
+    env(safe-area-inset-left);
+}
+
+main {
+  max-width: 28rem;
+  margin: 0 auto;
+  min-height: 100dvh;
+  padding: 0.65rem 1rem 1.1rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.top {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  min-height: 2.5rem;
+}
+
+.home,
+.export {
+  color: var(--muted);
+  font: inherit;
+  font-size: 0.95rem;
+  text-decoration: none;
+}
+
+.export {
+  border: 0;
+  background: transparent;
+  padding: 0.45rem 0.15rem;
+  min-height: 2.75rem;
+}
+
+.progress {
+  margin: 0 0 0 auto;
+  color: var(--muted);
+  font-size: 0.95rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.stage {
+  margin: 0.35rem auto 0.55rem;
+  height: min(28svh, 220px);
+  min-height: 7.5rem;
+  aspect-ratio: 2 / 3;
+  display: grid;
+}
+
+.stage img,
+.placeholder {
+  grid-area: 1 / 1;
+  width: 100%;
+  height: 100%;
+}
+
+.stage img {
+  object-fit: contain;
+}
+
+.placeholder {
+  margin: 0;
+  display: flex;
+  align-items: flex-end;
+  padding: 0.7rem 0.65rem;
+  border-radius: 3px;
+  background: linear-gradient(165deg, #3a3228 0%, #1a1612 100%);
+  color: #f3eadc;
+  font-size: 0.82rem;
+  line-height: 1.25;
+  box-shadow: 0 10px 22px rgba(40, 30, 16, 0.16);
+}
+
+.placeholder[hidden],
+.stage img[hidden] {
+  display: none;
+}
+
+h1 {
+  margin: 0.15rem 0 0.15rem;
+  font-size: 1.35rem;
+  font-weight: 650;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+  text-align: center;
+}
+
+.author {
+  margin: 0 0 0.85rem;
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.choices {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.source,
+.back {
+  font: inherit;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.source {
+  min-height: 3.35rem;
+  border-radius: 14px;
+  border: 1.5px solid var(--line);
+  background: var(--card);
+  color: var(--ink);
+  font-size: 1.15rem;
+}
+
+.source.is-chosen {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: #f6f1e7;
+}
+
+.source:active {
+  transform: scale(0.985);
+}
+
+.back {
+  margin: 0.7rem auto 0;
+  min-height: 2.75rem;
+  min-width: 6.5rem;
+  padding: 0.4rem 1rem;
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  font-size: 1.05rem;
+}
+
+.back:disabled {
+  opacity: 0.35;
+}
+
+.export.is-done {
+  color: var(--ink);
+}

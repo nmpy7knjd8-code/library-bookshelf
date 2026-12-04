@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#f6f1e7" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Where from" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/icons/favicon-32-v5.png" />
+    <link rel="shortcut icon" href="/favicon.ico?v=5" />
+    <title>Where from</title>
+  </head>
+  <body>
+    <main>
+      <header class="top">
+        <a class="home" id="home" href="./">Library</a>
+        <p class="progress" id="progress" aria-live="polite">0 / 0</p>
+        <button type="button" class="export" id="export">Export</button>
+      </header>
+      <div class="stage">
+        <img id="cover" alt="" hidden />
+        <p class="placeholder" id="placeholder" hidden></p>
+      </div>
+      <h1 id="title"></h1>
+      <p class="author" id="author"></p>
+      <div class="choices" id="choices"></div>
+      <button type="button" class="back" id="back">Back</button>
+    </main>
+    <script type="module" src="/src/sources.js"></script>
+  </body>
+</html>
