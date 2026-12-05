@@ -1,1 +1,782 @@
-[]
+[
+  {
+    "title": "The World as Will and Representation, Vol. I",
+    "author": "Arthur Schopenhauer",
+    "source": "Amazon"
+  },
+  {
+    "title": "Ideas",
+    "author": "Edmund Husserl",
+    "source": "Amazon"
+  },
+  {
+    "title": "Critique of Pure Reason",
+    "author": "Immanuel Kant",
+    "source": "Amazon"
+  },
+  {
+    "title": "Difference and Repetition",
+    "author": "Gilles Deleuze",
+    "source": "Amazon"
+  },
+  {
+    "title": "Logic",
+    "author": "Martin Heidegger",
+    "source": "Amazon"
+  },
+  {
+    "title": "Being and Time",
+    "author": "Martin Heidegger",
+    "source": "Amazon"
+  },
+  {
+    "title": "The Question Concerning Technology and Other Essays",
+    "author": "Martin Heidegger",
+    "source": "Amazon"
+  },
+  {
+    "title": "Ethics",
+    "author": "Benedict de Spinoza",
+    "source": "Amazon"
+  },
+  {
+    "title": "History of Political Philosophy",
+    "author": "Edited by Leo Strauss and Joseph Cropsey",
+    "source": "Amazon"
+  },
+  {
+    "title": "The Metaphysics",
+    "author": "Aristotle (tr. Hugh Lawson-Tancred, Penguin Classics)",
+    "source": "Amazon"
+  },
+  {
+    "title": "Oxford Student’s Aristotle, Vol. V: Ethics",
+    "author": "Aristotle (Oxford Student’s edition)",
+    "source": "Ray's Used"
+  },
+  {
+    "title": "The Philosophy of History",
+    "author": "G. W. F. Hegel (tr. J. Sibree)",
+    "source": "Ray's Used"
+  },
+  {
+    "title": "The Technological Society",
+    "author": "Jacques Ellul",
+    "source": "Amazon"
+  },
+  {
+    "title": "Limits to Medicine",
+    "author": "Ivan Illich",
+    "source": "Amazon"
+  },
+  {
+    "title": "Ride the Tiger",
+    "author": "Julius Evola",
+    "source": "Amazon"
+  },
+  {
+    "title": "Revolt Against the Modern World",
+    "author": "Julius Evola",
+    "source": "Amazon"
+  },
+  {
+    "title": "The Sacred and the Profane",
+    "author": "Mircea Eliade",
+    "source": "Amazon"
+  },
+  {
+    "title": "Simulacra and Simulation",
+    "author": "Jean Baudrillard",
+    "source": "Amazon"
+  },
+  {
+    "title": "Tractatus Logico-Philosophicus",
+    "author": "Ludwig Wittgenstein",
+    "source": "Amazon"
+  },
+  {
+    "title": "The Social Contract",
+    "author": "Jean-Jacques Rousseau",
+    "source": "Ray's Used"
+  },
+  {
+    "title": "The Gutenberg Galaxy",
+    "author": "Marshall McLuhan",
+    "source": "Ray's Used"
+  },
+  {
+    "title": "The Idea of the Holy",
+    "author": "Rudolf Otto",
+    "source": "online used"
+  },
+  {
+    "title": "The Decline of the West, Vol. II",
+    "author": "Oswald Spengler",
+    "source": "Ray's Used"
+  },
+  {
+    "title": "The World of Humanism, 1453–1517: The Rise of Modern Europe",
+    "author": "Myron P. Gilmore",
+    "source": "Ray's Used"
+  },
+  {
+    "title": "The American Lyceum",
+    "author": "Author uncertain",
+    "source": "Ray's Used"
+  },
+  {
+    "title": "Libido Dominandi: Sexual Liberation and Political Control",
+    "author": "E. Michael Jones",
+    "source": "Amazon"
+  },
+  {
+    "title": "Major Works, Vol. I",
+    "author": "Joseph de Maistre",
+    "source": "Amazon"
+  },
+  {
+    "title": "The Essential Writings of Christian Mysticism",
+    "author": "Associated with Bernard McGinn",
+    "source": "Amazon"
+  },
+  {
+    "title": "The Earth Has a Soul",
+    "author": "C. G. Jung, edited by Meredith Sabini",
+    "source": "Amazon"
+  },
+  {
+    "title": "The Key to Understand C. G. Jung",
+    "author": "Benoit Rousseau",
+    "source": "Amazon"
+  },
+  {
+    "title": "Man and His Symbols",
+    "author": "Carl G. Jung",
+    "source": "Amazon"
+  },
+  {
+    "title": "The Essential Works of Lenin",
+    "author": "V. I. Lenin",
+    "source": "Ray's Used"
+  },
+  {
+    "title": "Process and Reality, corrected edition",
+    "author": "Alfred North Whitehead",
+    "source": "Amazon"
+  },
+  {
+    "title": "Science and the Modern World",
+    "author": "Alfred North Whitehead",
+    "source": "Amazon"
+  },
+  {
+    "title": "Logos and Life",
+    "author": "Anna-Teresa Tymieniecka",
+    "source": "Ray's Used"
+  },
+  {
+    "title": "On Experience, Nature, and Freedom",
+    "author": "John Dewey",
+    "source": "Ray's Used"
+  },
+  {
+    "title": "Knowledge and Experience",
+    "author": "Rollins",
+    "source": "Ray's Used"
+  },
+  {
+    "title": "Meta-Meditations",
+    "author": "Sesonske and Fleming",
+    "source": "Ray's Used"
+  },
+  {
+    "title": "Time and Eternity",
+    "author": "Walter Terence Stace",
+    "source": "Ray's Used"
+  },
+  {
+    "title": "Mind: A Brief Introduction",
+    "author": "John R. Searle",
+    "source": "Ray's Used"
+  },
+  {
+    "title": "On the Genealogy of Morals",
+    "author": "Friedrich Nietzsche",
+    "source": "online used"
+  },
+  {
+    "title": "Philosophy of Poetry (The Genius of Lucretius)",
+    "author": "Henri Bergson",
+    "source": "Ray's Used"
+  },
+  {
+    "title": "Holy Bible (American Standard Version, with references)",
+    "author": "American Standard Version",
+    "source": "other"
+  },
+  {
+    "title": "Stalin",
+    "author": "Leon Trotsky",
+    "source": "Ray's Used"
+  },
+  {
+    "title": "Gödel, Escher, Bach",
+    "author": "Douglas Hofstadter",
+    "source": "Ray's Used"
+  },
+  {
+    "title": "Capitalist Realism: Is There No Alternative?",
+    "author": "Mark Fisher",
+    "source": "Amazon"
+  },
+  {
+    "title": "A Philosophy of Music Education (Second Edition)",
+    "author": "Bennett Reimer",
+    "source": "GR public library"
+  },
+  {
+    "title": "A Return to Love",
+    "author": "Marianne Williamson",
+    "source": "GR public library"
+  },
+  {
+    "title": "The Birth of Tragedy and The Case of Wagner",
+    "author": "Friedrich Nietzsche",
+    "source": "online used"
+  },
+  {
+    "title": "On the Aesthetic Education of Man",
+    "author": "Friedrich Schiller",
+    "source": "online used"
+  },
+  {
+    "title": "The Republic",
+    "author": "Plato (tr. Desmond Lee, Penguin Classics)",
+    "source": "Ray's Used"
+  },
+  {
+    "title": "The New Science",
+    "author": "Giambattista Vico (tr. Thomas Goddard Bergin and Max Harold Fisch)",
+    "source": "online used"
+  },
+  {
+    "title": "The Dialogues of Plato, Vol. II: The Republic",
+    "author": "Plato (tr. B. Jowett, Edition De Luxe)",
+    "source": "Ray's Used"
+  },
+  {
+    "title": "The Dialogues of Plato, Vol. IV: Charmides and Other Dialogues",
+    "author": "Plato (tr. B. Jowett, Edition De Luxe)",
+    "source": "Ray's Used"
+  },
+  {
+    "title": "A History of the Ancient World, second edition",
+    "author": "Chester G. Starr",
+    "source": "Ray's Used"
+  },
+  {
+    "title": "The Life of Greece",
+    "author": "Will Durant",
+    "source": "Ray's Used"
+  },
+  {
+    "title": "The Outline of History",
+    "author": "H. G. Wells",
+    "source": "Ray's Used"
+  },
+  {
+    "title": "The Legacy of Israel",
+    "author": "Various contributors",
+    "source": "Ray's Used"
+  },
+  {
+    "title": "Living Biographies of Famous Rulers",
+    "author": "Henry Thomas and Dana Lee Thomas",
+    "source": "Ray's Used"
+  },
+  {
+    "title": "Myths of Crete & Pre-Hellenic Europe",
+    "author": "Donald A. Mackenzie",
+    "source": "Ray's Used"
+  },
+  {
+    "title": "A History of the Western World",
+    "author": "Shepard B. Clough, Nina G. Garsoian, David L. Hicks, Peter Gay, David J. Brandenburg, et al. (Heath)",
+    "source": "Ray's Used"
+  },
+  {
+    "title": "China",
+    "author": "Felix Greene",
+    "source": "Ray's Used"
+  },
+  {
+    "title": "The Oxford Dictionary of Classical Myth and Religion",
+    "author": "Edited by Simon Price and Emily Kearns",
+    "source": "Ray's Used"
+  },
+  {
+    "title": "The Twelve Caesars",
+    "author": "Michael Grant",
+    "source": "Ray's Used"
+  },
+  {
+    "title": "The Age of Napoleon",
+    "author": "Will Durant (with Ariel Durant)",
+    "source": "Ray's Used"
+  },
+  {
+    "title": "Rethinking the Scientific Revolution",
+    "author": "Edited by Margaret J. Osler",
+    "source": "Ray's Used"
+  },
+  {
+    "title": "The Romantic Rebellion",
+    "author": "Kenneth Clark",
+    "source": "Ray's Used"
+  },
+  {
+    "title": "The Culture of Narcissism: American Life in an Age of Diminishing Expectations",
+    "author": "Christopher Lasch",
+    "source": "Amazon"
+  },
+  {
+    "title": "Lafayette Letters",
+    "author": "Edited by Edward Everett Dale",
+    "source": "Ray's Used"
+  },
+  {
+    "title": "Life of Lincoln",
+    "author": "Farm and Fireside Library, 1896",
+    "source": "Ray's Used"
+  },
+  {
+    "title": "African Game Trails, Vol. IV",
+    "author": "Theodore Roosevelt",
+    "source": "Ray's Used"
+  },
+  {
+    "title": "Alexander: The Ends of the Earth",
+    "author": "Valerio Massimo Manfredi",
+    "source": "Ray's Used"
+  },
+  {
+    "title": "The Era of Franklin D. Roosevelt",
+    "author": "Denis W. Brogan",
+    "source": "Ray's Used"
+  },
+  {
+    "title": "John Adams, Vol. I (1735–1784)",
+    "author": "Page Smith",
+    "source": "GR public library"
+  },
+  {
+    "title": "John Adams, Vol. II (1784–1826)",
+    "author": "Page Smith",
+    "source": "GR public library"
+  },
+  {
+    "title": "George Washington: The Making of an American Symbol",
+    "author": "Barry Schwartz",
+    "source": "GR public library"
+  },
+  {
+    "title": "Impressions of Lenin",
+    "author": "Angelica Balabanoff",
+    "source": "GR public library"
+  },
+  {
+    "title": "The Age of Ideas",
+    "author": "George R. Havens",
+    "source": "Ray's Used"
+  },
+  {
+    "title": "A History of Christianity, Volume I: Beginnings to 1500",
+    "author": "Kenneth Scott Latourette",
+    "source": "GR public library"
+  },
+  {
+    "title": "The Scientific Renaissance 1450–1630",
+    "author": "Marie Boas Hall",
+    "source": "GR public library"
+  },
+  {
+    "title": "The Origins of Modern Science",
+    "author": "Herbert Butterfield",
+    "source": "GR public library"
+  },
+  {
+    "title": "Greek Science in Antiquity",
+    "author": "Marshall Clagett",
+    "source": "GR public library"
+  },
+  {
+    "title": "The New Radicalism in America, 1889–1963: The Intellectual as a Social Type",
+    "author": "Christopher Lasch",
+    "source": "Ray's Used"
+  },
+  {
+    "title": "The Brothers Karamazov",
+    "author": "Fyodor Dostoevsky",
+    "source": "online used"
+  },
+  {
+    "title": "The Name of the Rose",
+    "author": "Umberto Eco",
+    "source": "online used"
+  },
+  {
+    "title": "Creative Evolution",
+    "author": "Henri Bergson",
+    "source": "online used"
+  },
+  {
+    "title": "Repetition and Philosophical Crumbs",
+    "author": "Søren Kierkegaard",
+    "source": "online used"
+  },
+  {
+    "title": "Concluding Unscientific Postscript",
+    "author": "Søren Kierkegaard (tr. Howard V. Hong and Edna H. Hong)",
+    "source": "Ray's Used"
+  },
+  {
+    "title": "The Rebel",
+    "author": "Albert Camus",
+    "source": "Amazon"
+  },
+  {
+    "title": "Three Complete Novels",
+    "author": "Nathaniel Hawthorne",
+    "source": "Ray's Used"
+  },
+  {
+    "title": "The Complete Poetry and Prose of William Blake",
+    "author": "William Blake",
+    "source": "Amazon"
+  },
+  {
+    "title": "The Essential Goethe",
+    "author": "Johann Wolfgang von Goethe",
+    "source": "Amazon"
+  },
+  {
+    "title": "Fearful Symmetry: A Study of William Blake",
+    "author": "Northrop Frye",
+    "source": "Amazon"
+  },
+  {
+    "title": "The Secular Scripture",
+    "author": "Northrop Frye",
+    "source": "Ray's Used"
+  },
+  {
+    "title": "The Hero with a Thousand Faces",
+    "author": "Joseph Campbell",
+    "source": "Ray's Used"
+  },
+  {
+    "title": "Music, Love, Death and Mann’s Doctor Faustus",
+    "author": "Fetzer",
+    "source": "Ray's Used"
+  },
+  {
+    "title": "Poems of Byron, Vol. II",
+    "author": "Lord Byron",
+    "source": "Ray's Used"
+  },
+  {
+    "title": "The Complete Poems of Cavafy",
+    "author": "C. P. Cavafy (tr. Rae Dalven)",
+    "source": "Ray's Used"
+  },
+  {
+    "title": "Poets on Poetry",
+    "author": "Edited by Norman",
+    "source": "Ray's Used"
+  },
+  {
+    "title": "One Hundred and One Famous Poems",
+    "author": "Anthology",
+    "source": "Ray's Used"
+  },
+  {
+    "title": "Disenchanted Images",
+    "author": "Zolotow",
+    "source": "Ray's Used"
+  },
+  {
+    "title": "Modern American Criticism",
+    "author": "Anthology / survey",
+    "source": "Ray's Used"
+  },
+  {
+    "title": "John Milton: Englishman",
+    "author": "James Holly Hanford",
+    "source": "Ray's Used"
+  },
+  {
+    "title": "Selected Essays of William Hazlitt",
+    "author": "William Hazlitt",
+    "source": "Ray's Used"
+  },
+  {
+    "title": "The Poetical Works of John Milton, Vol. II (London, 1808)",
+    "author": "John Milton",
+    "source": "Ray's Used"
+  },
+  {
+    "title": "The Dramatic Works of William Shakespeare, Vol. II (Hartford, 1832)",
+    "author": "William Shakespeare",
+    "source": "Ray's Used"
+  },
+  {
+    "title": "The Divine Comedy",
+    "author": "Dante Alighieri",
+    "source": "Amazon"
+  },
+  {
+    "title": "Paradise Lost",
+    "author": "John Milton",
+    "source": "Amazon"
+  },
+  {
+    "title": "Great Expectations",
+    "author": "Charles Dickens",
+    "source": "Ray's Used"
+  },
+  {
+    "title": "Babbitt",
+    "author": "Sinclair Lewis",
+    "source": "Ray's Used"
+  },
+  {
+    "title": "Light in August",
+    "author": "William Faulkner",
+    "source": "Ray's Used"
+  },
+  {
+    "title": "The American Romantics, 1800–1860 (American Literature Survey)",
+    "author": "American Literature Survey (revised edition)",
+    "source": "Ray's Used"
+  },
+  {
+    "title": "Milton and the Sons of God",
+    "author": "MacCallum",
+    "source": "Ray's Used"
+  },
+  {
+    "title": "The Dyer’s Hand",
+    "author": "W. H. Auden",
+    "source": "Ray's Used"
+  },
+  {
+    "title": "From Proust to Camus",
+    "author": "André Maurois",
+    "source": "Ray's Used"
+  },
+  {
+    "title": "Mark Twain’s Wound: A Casebook",
+    "author": "Edited by Lewis Leary",
+    "source": "Ray's Used"
+  },
+  {
+    "title": "Great American Prose Poems",
+    "author": "Edited by David Lehman",
+    "source": "Ray's Used"
+  },
+  {
+    "title": "Contemporary American Poetry",
+    "author": "Edited by A. Poulin Jr.",
+    "source": "Ray's Used"
+  },
+  {
+    "title": "Thirty-Eight Latin Stories",
+    "author": "Anne H. Groton and James M. May",
+    "source": "Ray's Used"
+  },
+  {
+    "title": "Shakespeare’s Language",
+    "author": "Frank Kermode",
+    "source": "Ray's Used"
+  },
+  {
+    "title": "Mason & Dixon",
+    "author": "Thomas Pynchon",
+    "source": "Ray's Used"
+  },
+  {
+    "title": "Shakespeare’s Sonnets",
+    "author": "William Shakespeare",
+    "source": "Ray's Used"
+  },
+  {
+    "title": "Shakespeare Studies: Macbeth",
+    "author": "Charlotte Porter and Helen A. Clarke (American Book Company)",
+    "source": "Ray's Used"
+  },
+  {
+    "title": "Hamann’s Poetical Works / Schriften",
+    "author": "J. G. Hamann",
+    "source": "Ray's Used"
+  },
+  {
+    "title": "Gulliver’s Travels",
+    "author": "Jonathan Swift",
+    "source": "Ray's Used"
+  },
+  {
+    "title": "Doktor Faustus",
+    "author": "Thomas Mann",
+    "source": "Ray's Used"
+  },
+  {
+    "title": "Autobiography of Bertrand Russell",
+    "author": "Bertrand Russell",
+    "source": "Ray's Used"
+  },
+  {
+    "title": "George Herbert",
+    "author": "Stanley Stewart",
+    "source": "Ray's Used"
+  },
+  {
+    "title": "Representative Man: Ralph Waldo Emerson in His Time",
+    "author": "Joel Porte",
+    "source": "Ray's Used"
+  },
+  {
+    "title": "Euripides III",
+    "author": "Euripides (ed. David Grene and Richmond Lattimore)",
+    "source": "Ray's Used"
+  },
+  {
+    "title": "The New Pocket Anthology of American Verse",
+    "author": "Edited by Oscar Williams",
+    "source": "Ray's Used"
+  },
+  {
+    "title": "James Joyce",
+    "author": "Richard Ellmann",
+    "source": "Ray's Used"
+  },
+  {
+    "title": "Oscar Wilde",
+    "author": "Hesketh Pearson",
+    "source": "Ray's Used"
+  },
+  {
+    "title": "Wheelock’s Latin",
+    "author": "Frederic M. Wheelock",
+    "source": "Ray's Used"
+  },
+  {
+    "title": "Reminiscences",
+    "author": "Thomas Carlyle",
+    "source": "Ray's Used"
+  },
+  {
+    "title": "Whatever Is Moving",
+    "author": "Howard Moss",
+    "source": "Ray's Used"
+  },
+  {
+    "title": "Infinite Jest",
+    "author": "David Foster Wallace",
+    "source": "online used"
+  },
+  {
+    "title": "Carlyle",
+    "author": "Emery Neff",
+    "source": "GR public library"
+  },
+  {
+    "title": "Flaubert",
+    "author": "Émile Faguet",
+    "source": "GR public library"
+  },
+  {
+    "title": "The Tragedy of King Lear",
+    "author": "William Shakespeare (intro & notes by Mary Barron)",
+    "source": "GR public library"
+  },
+  {
+    "title": "Ulysses",
+    "author": "James Joyce",
+    "source": "online used"
+  },
+  {
+    "title": "Wuthering Heights",
+    "author": "Emily Brontë",
+    "source": "Ray's Used"
+  },
+  {
+    "title": "Essays and Lectures",
+    "author": "Ralph Waldo Emerson (Library of America)",
+    "source": "online used"
+  },
+  {
+    "title": "Fireside Travels",
+    "author": "James Russell Lowell",
+    "source": "Ray's Used"
+  },
+  {
+    "title": "Political Essays",
+    "author": "James Russell Lowell",
+    "source": "Ray's Used"
+  },
+  {
+    "title": "My Study Windows",
+    "author": "James Russell Lowell",
+    "source": "Ray's Used"
+  },
+  {
+    "title": "Among My Books",
+    "author": "James Russell Lowell",
+    "source": "Ray's Used"
+  },
+  {
+    "title": "Essays, Moral, Economical, and Political",
+    "author": "Francis Bacon (Boston, 1833)",
+    "source": "Ray's Used"
+  },
+  {
+    "title": "Napoleon the Little",
+    "author": "Victor Hugo (London, 1882)",
+    "source": "Ray's Used"
+  },
+  {
+    "title": "Daniel Boone, and the Hunters of Kentucky",
+    "author": "W. H. Bogart (1854)",
+    "source": "Ray's Used"
+  },
+  {
+    "title": "Lives of the Caesars",
+    "author": "Suetonius",
+    "source": "Ray's Used"
+  },
+  {
+    "title": "The Iliad",
+    "author": "Homer",
+    "source": "online used"
+  },
+  {
+    "title": "Warren French’s biography of John Steinbeck",
+    "author": "Warren French",
+    "source": "Ray's Used"
+  },
+  {
+    "title": "Literary Essays (Vols. II & IV)",
+    "author": "James Russell Lowell",
+    "source": "Ray's Used"
+  },
+  {
+    "title": "Frederick the Great (Vols. I–IV)",
+    "author": "Thomas Carlyle",
+    "source": "GR public library"
+  },
+  {
+    "title": "Walden and Other Writings",
+    "author": "Henry David Thoreau",
+    "source": "online used"
+  }
+]
