@@ -1402,6 +1402,20 @@ body {
   margin-bottom: 0;
 }
 
+.book-source {
+  margin: 0.85rem 0 0;
+  text-align: right;
+  font-family: var(--font-ui);
+  font-size: 0.68rem;
+  line-height: 1.35;
+  letter-spacing: 0.01em;
+  color: #6a788c;
+}
+
+.book-source[hidden] {
+  display: none;
+}
+
 .author-card {
   display: grid;
   grid-template-columns: 72px 1fr;

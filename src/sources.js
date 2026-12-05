@@ -1,9 +1,9 @@
 import './sources.css'
 import { shelves } from './catalog.js'
 import { coverFor } from './covers-data.js'
+import { SOURCE_STORAGE_KEY, bookSourceKey } from './book-sources.js'
 
 const SOURCES = ["Ray's Used", 'GR public library', 'Amazon', 'online used', 'other']
-const STORAGE_KEY = 'library-book-sources'
 
 const STOP = new Set(['the', 'and', 'of', 'a', 'an', 'vol', 'vols', 'volume'])
 
@@ -57,7 +57,7 @@ function isbnFrom(meta) {
 }
 
 function bookKey(book) {
-  return `${book.title}\n${book.author}`
+  return bookSourceKey(book.title, book.author)
 }
 
 const books = shelves.flatMap((shelf) =>
@@ -76,7 +76,7 @@ const books = shelves.flatMap((shelf) =>
 
 function loadAnswers() {
   try {
-    const raw = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}')
+    const raw = JSON.parse(localStorage.getItem(SOURCE_STORAGE_KEY) || '{}')
     if (!raw || typeof raw !== 'object') return {}
     const out = {}
     for (const [key, value] of Object.entries(raw)) {
@@ -133,7 +133,7 @@ function taggedCount() {
 }
 
 function save() {
-  localStorage.setItem(STORAGE_KEY, JSON.stringify(answers))
+  localStorage.setItem(SOURCE_STORAGE_KEY, JSON.stringify(answers))
 }
 
 function choose(source) {

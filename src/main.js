@@ -6,6 +6,7 @@ import { shelves, countBooks } from './catalog.js'
 import { relatedClusters, worthExploring } from './discoveries.js'
 import { spineTextureUrl, hashString } from './textures.js'
 import { coverFor } from './covers-data.js'
+import { sourceLabelFor } from './book-sources.js'
 import { enrichmentFor } from './enrichments.js'
 import { buildAuthorIndex } from './authors.js'
 import { renderTimelineView, renderPathsView, renderAskView, mountIdeaMap, renderMapView } from './views.js'
@@ -411,6 +412,16 @@ function openPanel(id) {
     .split(/\n\n+/)
     .map((p) => `<p>${escapeHtml(p)}</p>`)
     .join('')
+
+  const acquired = document.getElementById('book-source')
+  const sourceLabel = sourceLabelFor(book.title, book.author)
+  if (sourceLabel) {
+    acquired.hidden = false
+    acquired.textContent = `Source: ${sourceLabel}`
+  } else {
+    acquired.hidden = true
+    acquired.textContent = ''
+  }
 
   const authorName = enrich?.author?.name || book.author
   const authorBio =
@@ -1002,6 +1013,7 @@ function buildAppHtml() {
       <section class="detail-section">
         <h3 class="detail-section-label">About this book</h3>
         <div class="detail-description" id="detail-description"></div>
+        <p class="book-source" id="book-source" hidden></p>
       </section>
       <section class="detail-section detail-author-block" id="detail-author-block">
         <h3 class="detail-section-label">About the author</h3>
